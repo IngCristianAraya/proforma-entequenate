@@ -1,0 +1,15 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f3f4f6"/>
+  <g transform="translate(200, 150)">
+    <rect x="0" y="0" width="400" height="200" fill="#dc2626" rx="10"/>
+    <rect x="10" y="10" width="380" height="180" fill="#ef4444" rx="5"/>
+    <rect x="50" y="50" width="120" height="80" fill="#fecaca" rx="5"/>
+    <rect x="230" y="50" width="120" height="80" fill="#fecaca" rx="5"/>
+    <circle cx="100" cy="280" r="30" fill="#374151"/>
+    <circle cx="300" cy="280" r="30" fill="#374151"/>
+    <circle cx="100" cy="280" r="15" fill="#9ca3af"/>
+    <circle cx="300" cy="280" r="15" fill="#9ca3af"/>
+    <rect x="80" y="200" width="240" height="80" fill="#b91c1c" rx="5"/>
+    <text x="200" y="245" font-family="Arial, sans-serif" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">CARRITO DE COMIDA</text>
+  </g>
+</svg>

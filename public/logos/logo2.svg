@@ -1,0 +1,10 @@
+<svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="80" fill="#ffffff" rx="8"/>
+  <g transform="translate(20, 40)">
+    <path d="M 0 -20 Q 10 -25 15 -15 L 20 0 L 15 15 Q 10 25 0 20 L -5 0 Z" fill="#ea580c"/>
+    <circle cx="8" cy="-8" r="3" fill="#fed7aa"/>
+    <circle cx="12" cy="5" r="2" fill="#fed7aa"/>
+  </g>
+  <text x="55" y="35" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#9a3412" style="font-style: italic;">Entequeñate</text>
+  <text x="55" y="52" font-family="Georgia, serif" font-size="9" fill="#c2410c">Comida Casera</text>
+</svg>
