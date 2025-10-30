@@ -9,7 +9,7 @@ export default function LandingMockup() {
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
           <h1 className="text-xl font-semibold text-gray-900">Tu Marca</h1>
           <a
-            href="https://wa.me/"
+            href="https://wa.me/51901426737?text=Hola%20quiero%20el%20dise%C3%B1o%20de%20logo%20y%20la%20landing%20informativa"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm text-orange-600 hover:text-orange-700"
@@ -28,7 +28,7 @@ export default function LandingMockup() {
           </p>
           <div className="mt-6">
             <Button asChild className="bg-orange-500 hover:bg-orange-600 text-white">
-              <a href="https://wa.me/" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+              <a href="https://wa.me/51901426737?text=Hola%20quiero%20el%20dise%C3%B1o%20de%20logo%20y%20la%20landing%20informativa" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
             </Button>
           </div>
         </section>
@@ -67,7 +67,7 @@ export default function LandingMockup() {
           <p className="text-gray-600">Te entrego una landing limpia y efectiva para captar clientes.</p>
           <div className="mt-6">
             <Button asChild className="bg-orange-500 hover:bg-orange-600 text-white">
-              <a href="https://wa.me/" target="_blank" rel="noopener noreferrer">Solicitar ahora</a>
+              <a href="https://wa.me/51901426737?text=Hola%20quiero%20el%20dise%C3%B1o%20de%20logo%20y%20la%20landing%20informativa" target="_blank" rel="noopener noreferrer">Solicitar ahora</a>
             </Button>
           </div>
         </section>

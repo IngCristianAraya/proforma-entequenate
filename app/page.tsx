@@ -485,10 +485,13 @@ export default function Home() {
 
         <footer className="text-center">
           <Button
+            asChild
             size="lg"
             className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-6 text-lg shadow-lg"
           >
-            Contáctame
+            <a href="https://wa.me/51901426737?text=Hola%20quiero%20el%20dise%C3%B1o%20de%20logo%20y%20la%20landing%20informativa" target="_blank" rel="noopener noreferrer">
+              Contáctame
+            </a>
           </Button>
         </footer>
       </div>
